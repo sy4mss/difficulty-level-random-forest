@@ -1,0 +1,429 @@
+<table border='1' >
+        <tr>
+          <td colspan='3'>Hasil Tes XII _KDM - Kelas : XII-LK </td>
+          <td colspan='45'></td>
+        </tr>
+        <tr>
+          <td colspan='2'>Jumlah Soal</td>
+          <td align='left'>40</td>
+          <td colspan='45'>B:benar S:salah TJ:Tidak Jawab</td>
+        </tr>
+		    <tr align='center'>
+		      <th>No </th>
+			    <th>No.Pes </th>
+		      <th>Nama Peserta</th>
+		      <th>Kelas</th>
+			    <th>B</th>
+			    <th>S</th>
+			    <th>TJ</th>
+			    <th>Skor</th>
+		    <th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th><th>13</th><th>14</th><th>15</th><th>16</th><th>17</th><th>18</th><th>19</th><th>20</th><th>21</th><th>22</th><th>23</th><th>24</th><th>25</th><th>26</th><th>27</th><th>28</th><th>29</th><th>30</th><th>31</th><th>32</th><th>33</th><th>34</th><th>35</th><th>36</th><th>37</th><th>38</th><th>39</th><th>40</th></tr> </tr>   	 
+      <tr align='center'>
+	  <td></td>
+      <td> Kunci --> </td>
+	  <td></td>
+	  <td></td>
+	  <td>  </td>
+	  <td>  </td>
+	  <td>  </td>
+	  <td>  </td><td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> E</td><td> C</td><td> B</td><td> A</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> E</td><td> A</td><td> B</td><td> A</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> D</td><td> B</td><td> E</td><td> E</td><td> E</td><td> C</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 1 </td>
+ <td> 2023028 </td>
+  <td> ADELIA SAPITRI </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 29 </td>
+ <td align='center'> 11 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 72.5 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> C</td><td> C</td><td> B</td><td> E</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> D</td><td> A</td><td> C</td><td> B</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> E</td><td> D</td><td> C</td><td> E</td><td> D</td><td> C</td><td> A</td><td> A</td><td> A</td><td> E</td><td> E</td><td> A</td><td> D</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 2 </td>
+ <td> 2023030 </td>
+  <td> ALIA RAHMA ZAHRA </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 32 </td>
+ <td align='center'> 8 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 80 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> A</td><td> C</td><td> B</td><td> D</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> E</td><td> A</td><td> C</td><td> A</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> E</td><td> D</td><td> E</td><td> E</td><td> C</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> A</td></tr>
+ <tr>
+ <td align='center'> 3 </td>
+ <td> 2023031 </td>
+  <td> ALIKA UMIRA </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 30 </td>
+ <td align='center'> 10 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 75 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> E</td><td> E</td><td> E</td><td> C</td><td> B</td><td> E</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> D</td><td> A</td><td> B</td><td> D</td><td> A</td><td> C</td><td> D</td><td> A</td><td> E</td><td> C</td><td> D</td><td> C</td><td> E</td><td> E</td><td> D</td><td> A</td><td> A</td><td> C</td><td> A</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 4 </td>
+ <td> 2023032 </td>
+  <td> ALIVIA SYARANI </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 32 </td>
+ <td align='center'> 8 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 80 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> C</td><td> C</td><td> B</td><td> C</td><td> C</td><td> E</td><td> B</td><td> E</td><td> B</td><td> E</td><td> A</td><td> C</td><td> D</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> D</td><td> B</td><td> C</td><td> E</td><td> D</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 5 </td>
+ <td> 2023033 </td>
+  <td> ALYANCI YUAN PRATIWI </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 31 </td>
+ <td align='center'> 9 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 77.5 </td>
+ <td> B</td><td> B</td><td> A</td><td> D</td><td> D</td><td> E</td><td> B</td><td> C</td><td> B</td><td> A</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> D</td><td> A</td><td> C</td><td> A</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> E</td><td> D</td><td> E</td><td> E</td><td> D</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> D</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 6 </td>
+ <td> 2023034 </td>
+  <td> AMANDA PUTRI SYAM </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 28 </td>
+ <td align='center'> 12 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 70 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> E</td><td> E</td><td> B</td><td> C</td><td> B</td><td> B</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> D</td><td> A</td><td> C</td><td> A</td><td> A</td><td> C</td><td> D</td><td> A</td><td> B</td><td> C</td><td> E</td><td> A</td><td> C</td><td> E</td><td> D</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> B</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 7 </td>
+ <td> 2023035 </td>
+  <td> ANDHIKA ARIYANTO </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 34 </td>
+ <td align='center'> 6 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 85 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> B</td><td> C</td><td> B</td><td> D</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> E</td><td> A</td><td> C</td><td> A</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> D</td><td> D</td><td> E</td><td> E</td><td> D</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 8 </td>
+ <td> 2023036 </td>
+  <td> AULLIA PUTRI AZ-ZAHRA </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 32 </td>
+ <td align='center'> 8 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 80 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> B</td><td> C</td><td> B</td><td> B</td><td> C</td><td> E</td><td> C</td><td> E</td><td> C</td><td> D</td><td> A</td><td> D</td><td> A</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> D</td><td> D</td><td> E</td><td> E</td><td> D</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 9 </td>
+ <td> 2023037 </td>
+  <td> AURA HAFIFAH BASYARUDIN </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 27 </td>
+ <td align='center'> 13 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 67.5 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> E</td><td> E</td><td> B</td><td> C</td><td> C</td><td> C</td><td> C</td><td> E</td><td> B</td><td> E</td><td> B</td><td> E</td><td> A</td><td> E</td><td> D</td><td> A</td><td> C</td><td> D</td><td> A</td><td> D</td><td> E</td><td> D</td><td> B</td><td> C</td><td> E</td><td> D</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 10 </td>
+ <td> 2023038 </td>
+  <td> AZAHRA AULIA SETIAWAN </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 31 </td>
+ <td align='center'> 9 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 77.5 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> E</td><td> C</td><td> B</td><td> B</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> A</td><td> A</td><td> C</td><td> D</td><td> A</td><td> C</td><td> C</td><td> A</td><td> C</td><td> B</td><td> E</td><td> B</td><td> E</td><td> E</td><td> D</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 11 </td>
+ <td> 2023039 </td>
+  <td> BULAN RIANI </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 34 </td>
+ <td align='center'> 6 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 85 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> B</td><td> C</td><td> B</td><td> B</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> E</td><td> A</td><td> C</td><td> A</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> D</td><td> D</td><td> E</td><td> E</td><td> D</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 12 </td>
+ <td> 2023040 </td>
+  <td> BUNGA </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 29 </td>
+ <td align='center'> 11 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 72.5 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> B</td><td> C</td><td> B</td><td> D</td><td> C</td><td> E</td><td> D</td><td> E</td><td> B</td><td> D</td><td> A</td><td> A</td><td> B</td><td> A</td><td> B</td><td> C</td><td> A</td><td> B</td><td> C</td><td> D</td><td> B</td><td> A</td><td> E</td><td> D</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> C</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 13 </td>
+ <td> 2023041 </td>
+  <td> BUNGA ANNATASYA </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 38 </td>
+ <td align='center'> 2 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 95 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> B</td><td> C</td><td> B</td><td> A</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> E</td><td> A</td><td> B</td><td> A</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> D</td><td> B</td><td> E</td><td> E</td><td> C</td><td> C</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 14 </td>
+ <td> 2023042 </td>
+  <td> CHYNTIA PUTRI ADZHA FADILLAH </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 34 </td>
+ <td align='center'> 6 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 85 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> B</td><td> C</td><td> B</td><td> A</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> E</td><td> B</td><td> B</td><td> B</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> D</td><td> C</td><td> E</td><td> E</td><td> D</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 15 </td>
+ <td> 2023043 </td>
+  <td> FARISA SAEVA SADIYA RATNO </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 33 </td>
+ <td align='center'> 7 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 82.5 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> B</td><td> C</td><td> B</td><td> A</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> E</td><td> E</td><td> C</td><td> A</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> D</td><td> D</td><td> E</td><td> E</td><td> D</td><td> A</td><td> A</td><td> D</td><td> A</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 16 </td>
+ <td> 2023044 </td>
+  <td> FEBRINA CAHAYA AMIRA </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 33 </td>
+ <td align='center'> 7 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 82.5 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> E</td><td> C</td><td> B</td><td> A</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> E</td><td> A</td><td> B</td><td> A</td><td> A</td><td> C</td><td> D</td><td> A</td><td> D</td><td> B</td><td> C</td><td> B</td><td> E</td><td> E</td><td> D</td><td> C</td><td> A</td><td> A</td><td> A</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> E</td></tr>
+ <tr>
+ <td align='center'> 17 </td>
+ <td> 2023045 </td>
+  <td> IKA DIAN NURJANAH </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 0 </td>
+ <td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td></tr>
+ <tr>
+ <td align='center'> 18 </td>
+ <td> 2023046 </td>
+  <td> KAYLA PUTRI ANGELIA </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 0 </td>
+ <td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td><td> </td></tr>
+ <tr>
+ <td align='center'> 19 </td>
+ <td> 2023047 </td>
+  <td> KHIARA AURELINDIRA </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 29 </td>
+ <td align='center'> 11 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 72.5 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> C</td><td> C</td><td> B</td><td> E</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> E</td><td> E</td><td> C</td><td> A</td><td> A</td><td> C</td><td> C</td><td> E</td><td> D</td><td> C</td><td> B</td><td> B</td><td> C</td><td> E</td><td> D</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> B</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 20 </td>
+ <td> 2023048 </td>
+  <td> KINANTI SEKAR CAHYANI </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 37 </td>
+ <td align='center'> 3 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 92.5 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> E</td><td> C</td><td> B</td><td> A</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> E</td><td> A</td><td> C</td><td> A</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> D</td><td> B</td><td> E</td><td> E</td><td> C</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 21 </td>
+ <td> 2023049 </td>
+  <td> MARLIANA CAHYA NINGTIAS </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 33 </td>
+ <td align='center'> 7 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 82.5 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> B</td><td> C</td><td> B</td><td> D</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> E</td><td> B</td><td> B</td><td> A</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> E</td><td> A</td><td> E</td><td> E</td><td> D</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 22 </td>
+ <td> 2023050 </td>
+  <td> MAULIDA AULIA SYIFA </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 34 </td>
+ <td align='center'> 6 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 85 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> B</td><td> C</td><td> B</td><td> B</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> E</td><td> A</td><td> B</td><td> A</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> D</td><td> E</td><td> C</td><td> E</td><td> D</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 23 </td>
+ <td> 2023051 </td>
+  <td> MUHAMMAD YUSUF FATURAHMAN </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 29 </td>
+ <td align='center'> 11 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 72.5 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> A</td><td> D</td><td> B</td><td> C</td><td> A</td><td> B</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> D</td><td> B</td><td> B</td><td> D</td><td> A</td><td> C</td><td> C</td><td> E</td><td> B</td><td> C</td><td> D</td><td> B</td><td> E</td><td> E</td><td> D</td><td> E</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 24 </td>
+ <td> 2023052 </td>
+  <td> NABILA </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 36 </td>
+ <td align='center'> 4 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 90 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> B</td><td> C</td><td> B</td><td> A</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> E</td><td> A</td><td> B</td><td> A</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> E</td><td> B</td><td> E</td><td> E</td><td> D</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 25 </td>
+ <td> 2023053 </td>
+  <td> NAYLA PUTRI </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 33 </td>
+ <td align='center'> 7 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 82.5 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> B</td><td> C</td><td> B</td><td> E</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> E</td><td> A</td><td> B</td><td> A</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> E</td><td> B</td><td> C</td><td> E</td><td> D</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> B</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 26 </td>
+ <td> 2023054 </td>
+  <td> NAYLA RAZKIA </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 36 </td>
+ <td align='center'> 4 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 90 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> B</td><td> C</td><td> B</td><td> B</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> E</td><td> A</td><td> B</td><td> A</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> D</td><td> B</td><td> E</td><td> E</td><td> C</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 27 </td>
+ <td> 2023055 </td>
+  <td> NOURURA FANISA RUDYANTO </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 28 </td>
+ <td align='center'> 12 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 70 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> B</td><td> C</td><td> B</td><td> C</td><td> C</td><td> E</td><td> D</td><td> E</td><td> B</td><td> C</td><td> D</td><td> B</td><td> B</td><td> A</td><td> C</td><td> E</td><td> A</td><td> B</td><td> C</td><td> E</td><td> B</td><td> A</td><td> E</td><td> D</td><td> A</td><td> A</td><td> E</td><td> C</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 28 </td>
+ <td> 2023056 </td>
+  <td> NUR AURANISYA </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 30 </td>
+ <td align='center'> 10 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 75 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> E</td><td> E</td><td> B</td><td> C</td><td> B</td><td> B</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> E</td><td> A</td><td> C</td><td> A</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> C</td><td> B</td><td> A</td><td> E</td><td> D</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> A</td><td> B</td><td> A</td><td> A</td></tr>
+ <tr>
+ <td align='center'> 29 </td>
+ <td> 2023057 </td>
+  <td> PULUNG FIRMAN JATI </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 34 </td>
+ <td align='center'> 6 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 85 </td>
+ <td> B</td><td> B</td><td> A</td><td> D</td><td> D</td><td> E</td><td> E</td><td> C</td><td> B</td><td> B</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> E</td><td> A</td><td> C</td><td> D</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> D</td><td> B</td><td> E</td><td> E</td><td> D</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 30 </td>
+ <td> 2023058 </td>
+  <td> RAISYA RENATA PUTRI </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 34 </td>
+ <td align='center'> 6 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 85 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> E</td><td> E</td><td> B</td><td> C</td><td> B</td><td> B</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> E</td><td> A</td><td> B</td><td> A</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> D</td><td> B</td><td> A</td><td> E</td><td> D</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 31 </td>
+ <td> 2023059 </td>
+  <td> RIANI HIDAYAT </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 34 </td>
+ <td align='center'> 6 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 85 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> B</td><td> C</td><td> B</td><td> E</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> E</td><td> A</td><td> B</td><td> A</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> E</td><td> B</td><td> E</td><td> E</td><td> D</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> D</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 32 </td>
+ <td> 2023060 </td>
+  <td> RINA NOVIANA SARI DEVI </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 36 </td>
+ <td align='center'> 4 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 90 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> B</td><td> C</td><td> B</td><td> A</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> E</td><td> A</td><td> B</td><td> A</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> D</td><td> B</td><td> C</td><td> E</td><td> C</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 33 </td>
+ <td> 2023061 </td>
+  <td> SENDI IRAWAN </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 33 </td>
+ <td align='center'> 7 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 82.5 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> B</td><td> C</td><td> B</td><td> A</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> D</td><td> A</td><td> B</td><td> D</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> E</td><td> B</td><td> C</td><td> E</td><td> D</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 34 </td>
+ <td> 2023062 </td>
+  <td> SHAFIRA SURYA MUMTAZ </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 35 </td>
+ <td align='center'> 5 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 87.5 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> E</td><td> C</td><td> B</td><td> E</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> E</td><td> A</td><td> B</td><td> A</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> D</td><td> B</td><td> A</td><td> E</td><td> C</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> B</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 35 </td>
+ <td> 2023063 </td>
+  <td> SONY FRIDO YULIANTO </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 35 </td>
+ <td align='center'> 5 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 87.5 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> B</td><td> C</td><td> B</td><td> B</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> E</td><td> A</td><td> B</td><td> A</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> D</td><td> B</td><td> E</td><td> E</td><td> D</td><td> A</td><td> A</td><td> D</td><td> A</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 36 </td>
+ <td> 2023064 </td>
+  <td> VIDYAH PUTRI RIZAL </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 32 </td>
+ <td align='center'> 8 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 80 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> B</td><td> C</td><td> B</td><td> B</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> E</td><td> E</td><td> B</td><td> A</td><td> A</td><td> C</td><td> C</td><td> C</td><td> B</td><td> C</td><td> E</td><td> B</td><td> C</td><td> E</td><td> D</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 37 </td>
+ <td> 2023065 </td>
+  <td> WISNU AJI </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 34 </td>
+ <td align='center'> 6 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 85 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> B</td><td> C</td><td> B</td><td> B</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> E</td><td> A</td><td> B</td><td> D</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> C</td><td> B</td><td> E</td><td> E</td><td> D</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 38 </td>
+ <td> 2023066 </td>
+  <td> WITRIE SADEWO </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 36 </td>
+ <td align='center'> 4 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 90 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> D</td><td> E</td><td> E</td><td> C</td><td> B</td><td> B</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> E</td><td> A</td><td> B</td><td> A</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> E</td><td> B</td><td> A</td><td> E</td><td> D</td><td> C</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> A</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 39 </td>
+ <td> 2023067 </td>
+  <td> YUNITA CITRA LESTARI </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 31 </td>
+ <td align='center'> 9 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 77.5 </td>
+ <td> B</td><td> C</td><td> A</td><td> D</td><td> C</td><td> E</td><td> B</td><td> C</td><td> B</td><td> B</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> E</td><td> A</td><td> B</td><td> A</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> C</td><td> B</td><td> C</td><td> E</td><td> D</td><td> A</td><td> A</td><td> E</td><td> A</td><td> C</td><td> E</td><td> E</td><td> C</td><td> A</td><td> C</td></tr>
+ <tr>
+ <td align='center'> 40 </td>
+ <td> 2023068 </td>
+  <td> ZAHRA AMELIA </td>
+  <td align='center'> XII-LK-  </td>
+ <td align='center'> 31 </td>
+ <td align='center'> 9 </td>
+ <td align='center'> 0 </td>
+ <td align='center'> 77.5 </td>
+ <td> B</td><td> B</td><td> A</td><td> D</td><td> D</td><td> E</td><td> B</td><td> C</td><td> B</td><td> D</td><td> C</td><td> E</td><td> C</td><td> E</td><td> B</td><td> E</td><td> A</td><td> C</td><td> B</td><td> A</td><td> C</td><td> C</td><td> A</td><td> B</td><td> C</td><td> E</td><td> B</td><td> E</td><td> E</td><td> D</td><td> A</td><td> A</td><td> E</td><td> A</td><td> E</td><td> E</td><td> D</td><td> C</td><td> A</td><td> C</td></tr></table>
