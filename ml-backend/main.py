@@ -1,6 +1,7 @@
+import json
 from fastapi import FastAPI, UploadFile, File, Form
-from preprocessing import load_data, process_data, process_kunci_jawaban
-
+from preprocessing import load_data, process_data, process_kunci_jawaban, process_fitur_item
+from prediction import predict
 app = FastAPI()
 
 @app.post("/file-upload") 
@@ -56,19 +57,26 @@ async def upload_file(
         
         
         kunci_jawaban, start_row = process_kunci_jawaban(df_raw)
-        fitur_item = 2
-        hasil_klasifikasi = 3
-        data_soal, data_siswa, data_respons = process_data(df_raw, kunci_jawaban, start_row, kode_mapel, kode_semester, kode_tahun)
-        print(data_soal)
-        print(data_siswa)
-        print(data_respons)
+
+        data_soal, data_siswa, data_respons, data_nilai_siswa = process_data(df_raw, kunci_jawaban, start_row, kode_mapel, kode_semester, kode_tahun)
+        data_fitur_item = process_fitur_item(data_soal, data_siswa, data_respons, data_nilai_siswa)
+        
+        data_hasil_klasifikasi = predict(data_fitur_item)
+        
+        data_hasil_klasifikasi_clean = json.loads(data_hasil_klasifikasi.to_json(orient='records'))
+        data_soal_clean = json.loads(data_soal.to_json(orient='records')) 
+        data_siswa_clean = json.loads(data_siswa.to_json(orient='records'))
+        data_respons_clean = json.loads(data_respons.to_json(orient='records'))
+        data_nilai_siswa_clean = json.loads(data_nilai_siswa.to_json(orient='records'))
+        data_fitur_item_clean = json.loads(data_fitur_item.to_json(orient='records'))        
         return {
             "status": "Success", 
-            "data_soal": data_soal,
-            "data_siswa": data_siswa,
-            "data_respons": data_respons,
-            "data_fitur_item": fitur_item,
-            "data_hasil_klasifikasi": hasil_klasifikasi
+            "data_soal": data_soal_clean,
+            "data_siswa": data_siswa_clean,
+            "data_respons": data_respons_clean,
+            "data_nilai_siswa": data_nilai_siswa_clean,
+            "data_fitur_item": data_fitur_item_clean,
+            "data_hasil_klasifikasi": data_hasil_klasifikasi_clean
         }
         
     except Exception as e:

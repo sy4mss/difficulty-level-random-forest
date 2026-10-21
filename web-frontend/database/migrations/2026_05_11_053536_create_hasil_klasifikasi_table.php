@@ -12,7 +12,7 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('hasil_klasifikasi', function (Blueprint $table) {
-            $table->unsignedBigInteger('id_soal')->primary();
+            $table->string('id_soal')->primary();
             $table->enum('label_kesulitan', ['Mudah', 'Sedang', 'Sulit']);
             $table->timestamps();
 

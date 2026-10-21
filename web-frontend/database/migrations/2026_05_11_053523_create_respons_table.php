@@ -12,10 +12,10 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('respons', function (Blueprint $table) {
-            $table->id('id_respons');
-            $table->unsignedBigInteger('id_soal');
+            $table->string('id_respons')->primary();
+            $table->string('id_soal');
             $table->string('id_siswa');
-            $table->string('pilihan_jawaban', 1); // Jawaban A, B, C, D, atau E
+            $table->string('pilihan_jawaban'); // Jawaban A, B, C, D, atau E
             $table->timestamps();
 
             // Relasi untuk menjaga integritas data

@@ -12,10 +12,11 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('fitur_item', function (Blueprint $table) {
-            $table->unsignedBigInteger('id_soal')->primary();
+            $table->string('id_soal')->primary();
             $table->float('difficulty_index'); // Persentase Benar (P)
             $table->float('discrimination_index'); // Indeks Diskriminasi (D)
-            $table->float('entropi'); // Entropi (H)
+            $table->float('entropy'); // Entropi (H)
+            $table->string('ground_truth');
             $table->timestamps();
 
             $table->foreign('id_soal')->references('id_soal')->on('soal')->onDelete('cascade');

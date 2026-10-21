@@ -7,6 +7,16 @@
             <h1 class="text-2xl font-extrabold mb-6 text-slate-800">Analisis Tingkat Kesulitan Soal <span
                     class="text-blue-600">(Random Forest)</span></h1>
 
+            @if (session('success'))
+                <div class="bg-green-100 p-4 mb-6 text-green-700 rounded-lg border border-green-200 flex items-center gap-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                    {{ session('success') }}
+                </div>
+            @endif
+
             @if (session('error'))
                 <div class="bg-rose-100 p-4 mb-6 text-rose-700 rounded-lg border border-rose-200 flex items-center gap-2">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -38,25 +48,26 @@
                             <option value="Bahasa Arab">Bahasa Arab</option>
                             <option value="Bahasa Indonesia">Bahasa Indonesia</option>
                             <option value="Bahasa Inggris">Bahasa Inggris</option>
-                            <option value="BK">BK (Bimbingan Konseling)</option>
+                            <option value="BK (Bimbingan Konseling)">BK (Bimbingan Konseling)</option>
                             <option value="Farmakognosi">Farmakognosi</option>
                             <option value="Farmakologi">Farmakologi</option>
                             <option value="Hematologi">Hematologi</option>
                             <option value="Histologi">Histologi</option>
                             <option value="Ilmu Penyakit">Ilmu Penyakit</option>
                             <option value="Imunoserologi">Imunoserologi</option>
-                            <option value="KDM">KDM (Kebutuhan Dasar Manusia)</option>
-                            <option value="KDTK">KDTK (Keterampilan Dasar Tindakan Keperawatan)</option>
+                            <option value="KDM (Kebutuhan Dasar Manusia)">KDM (Kebutuhan Dasar Manusia)</option>
+                            <option value="KDTK (Keterampilan Dasar Tindakan Keperawatan)">KDTK (Keterampilan Dasar Tindakan
+                                Keperawatan)</option>
                             <option value="Kimia Farmasi">Kimia Farmasi</option>
                             <option value="Kimia Klinik">Kimia Klinik</option>
-                            <option value="KWH">KWH (Kewirausahaan)</option>
+                            <option value="KWH (Kewirausahaan)">KWH (Kewirausahaan)</option>
                             <option value="Matematika">Matematika</option>
                             <option value="Mikrobiologi">Mikrobiologi</option>
-                            <option value="PAI">PAI (Pendidikan Agama Islam)</option>
+                            <option value="PAI (Pendidikan Agama Islam)">PAI (Pendidikan Agama Islam)</option>
                             <option value="Pelayanan Farmasi">Pelayanan Farmasi</option>
                             <option value="Penjaskes (Pendidikan Jasmani dan Kesehatan)">Penjaskes</option>
                             <option value="Penunjang Diagnostik">Penunjang Diagnostik</option>
-                            <option value="PKN">PKN (Pendidikan Kewarganegaraan)</option>
+                            <option value="PKN (Pendidikan Kewarganegaraan)">PKN (Pendidikan Kewarganegaraan)</option>
                             <option value="Praktik Ilmu Resep">Praktik Ilmu Resep</option>
                         </select>
 

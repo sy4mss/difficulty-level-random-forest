@@ -13,11 +13,19 @@ return new class extends Migration
     {
         Schema::create('soal', function (Blueprint $table) {
             // PASTIKAN ADA TEKS 'id_soal' DI DALAM KURUNG
-            $table->id('id_soal');
+            $table->string('id_soal')->primary();
             $table->string('mapel');
-            $table->string('semester', 1);   // Menyimpan semester (misal: "Ganjil" / "Genap")
-            $table->string('tahun_ajaran', 9);
-            $table->string('kunci_jawaban', 1);
+            $table->string('kelas');
+            $table->string('semester');   // Menyimpan semester (misal: "Ganjil" / "Genap")
+            $table->string('tahun_ajaran');
+            $table->string('kunci_jawaban');
+            $table->integer('total_benar')->default(0);
+            $table->integer('jumlah_siswa')->default(0);
+            $table->integer('total_a')->default(0);
+            $table->integer("total_b")->default(0);
+            $table->integer('total_c')->default(0);
+            $table->integer('total_d')->default(0);
+            $table->integer('total_e')->default(0);
             $table->timestamps();
         });
     }
